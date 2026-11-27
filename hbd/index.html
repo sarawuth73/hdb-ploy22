@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0B0910">
+  <meta name="description" content="Happy Birthday Ploy 22">
+  <title>Happy Birthday Ploy 22</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23FF5C8A' d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Charm:wght@400;700&family=Great+Vibes&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/games.css">
+</head>
+<body data-page="greet" class="theme-light">
+
+<!-- ============ SVG SPRITE ============ -->
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- suits -->
+  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></symbol>
+  <symbol id="i-spade" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.8C9.2 5.8 3 9.3 3 14a4.5 4.5 0 0 0 7.6 3.3c-.3 1.9-1.2 3.4-2.6 4.7h8c-1.4-1.3-2.3-2.8-2.6-4.7A4.5 4.5 0 0 0 21 14c0-4.7-6.2-8.2-9-12.2z"/></symbol>
+  <symbol id="i-diamond" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.5l8.2 10.5L12 22.5 3.8 12z"/></symbol>
+  <symbol id="i-club" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="12" cy="6.6" r="4.3"/><circle cx="6.6" cy="13.4" r="4.3"/><circle cx="17.4" cy="13.4" r="4.3"/><path d="M10.8 11h2.4l1.1 7.8c.3 1.4 1.3 2.3 2.6 2.9H7.1c1.3-.6 2.3-1.5 2.6-2.9z"/></g></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.2l2.95 6.6 7.2.7-5.43 4.8 1.6 7.07L12 17.7l-6.32 3.67 1.6-7.07L1.85 9.5l7.2-.7z"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1C12.8 8 16 11.2 23 12 16 12.8 12.8 16 12 23 11.2 16 8 12.8 1 12 8 11.2 11.2 8 12 1Z"/></symbol>
+  <symbol id="i-crown" viewBox="0 0 24 24"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 11H5z" fill="currentColor"/><rect x="5" y="19" width="14" height="2" rx="1" fill="currentColor"/><circle cx="3" cy="7.5" r="1.4" fill="currentColor"/><circle cx="21" cy="7.5" r="1.4" fill="currentColor"/><circle cx="12" cy="4.4" r="1.4" fill="currentColor"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="4.5" y="11.5" width="15" height="9.5" rx="1.2" fill="currentColor"/><rect x="3" y="8" width="18" height="4.2" rx="1" fill="currentColor"/><rect x="11" y="8" width="2" height="13" fill="#fff" opacity=".75"/><path d="M12 8C10 4 6.5 4 6.8 6.2 7.1 8 10.5 8 12 8zm0 0c2-4 5.5-4 5.2-1.8C16.9 8 13.5 8 12 8z" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <!-- UI -->
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10" width="15" height="11" rx="2.5" fill="currentColor"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11m0-11-11 11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" fill="currentColor"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-redo" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 1-2.6-5.9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M20 3.5v5h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><g fill="currentColor"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></g></symbol>
+  <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5.5l11-2.5v12.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.8" fill="currentColor"/><circle cx="17.5" cy="15.5" r="2.8" fill="currentColor"/></symbol>
+  <symbol id="i-volume" viewBox="0 0 24 24"><path d="M3 9.5h4l5-4.5v14l-5-4.5H3z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-volume-off" viewBox="0 0 24 24"><path d="M3 9.5h4l5-4.5v14l-5-4.5H3z" fill="currentColor"/><path d="M16 9l6 6m0-6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-wheel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3 5.3 18.7" stroke="currentColor" stroke-width="1.4"/><circle cx="12" cy="12" r="2.6" fill="currentColor"/></symbol>
+  <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="10" r="1.8" fill="currentColor"/><path d="M4 17l5-5 4 4 3-3 4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+  <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-door" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="15.5" cy="12" r="1.3" fill="currentColor"/></symbol>
+  <symbol id="i-dagger" viewBox="0 0 24 24"><path d="M12 1.5l2.2 3.2V15H9.8V4.7z" fill="currentColor"/><rect x="6.5" y="15" width="11" height="2.2" rx="1.1" fill="currentColor"/><rect x="11" y="17" width="2" height="4" fill="currentColor"/><circle cx="12" cy="22" r="1.3" fill="currentColor"/></symbol>
+
+  <!-- prize icons -->
+  <symbol id="p-piano" viewBox="0 0 48 48"><path d="M9 32l-2.5 11M39 32l2.5 11M24 32v7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><rect x="3" y="11" width="42" height="21" rx="3" fill="currentColor"/><rect x="6" y="19" width="36" height="10.5" rx="1" fill="#fff"/><path d="M10.5 19v10.5M15 19v10.5M19.5 19v10.5M24 19v10.5M28.5 19v10.5M33 19v10.5M37.5 19v10.5" stroke="currentColor" stroke-width=".9"/><g fill="#1A1424"><rect x="9.3" y="19" width="2.4" height="6" rx=".4"/><rect x="13.8" y="19" width="2.4" height="6" rx=".4"/><rect x="22.8" y="19" width="2.4" height="6" rx=".4"/><rect x="27.3" y="19" width="2.4" height="6" rx=".4"/><rect x="31.8" y="19" width="2.4" height="6" rx=".4"/><rect x="36.3" y="19" width="2.4" height="6" rx=".4"/></g><circle cx="9" cy="15" r="1.3" fill="#fff" opacity=".75"/><rect x="29" y="14" width="12" height="2" rx="1" fill="#fff" opacity=".5"/></symbol>
+  <symbol id="p-dryer" viewBox="0 0 48 48"><path d="M14 27h8l-1.6 15.2a2 2 0 0 1-2 1.8h-.8a2 2 0 0 1-2-1.8z" fill="currentColor"/><path d="M26 12.5h13a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3H26z" fill="currentColor"/><circle cx="18" cy="18" r="12" fill="currentColor"/><circle cx="18" cy="18" r="5.5" fill="#fff" opacity=".9"/><circle cx="18" cy="18" r="2" fill="currentColor"/><path d="M44 14.5h2.5M44 18h3.5M44 21.5h2.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity=".7"/><rect x="15.5" y="32" width="5" height="2" rx="1" fill="#fff" opacity=".6"/></symbol>
+  <symbol id="p-watch" viewBox="0 0 48 48"><rect x="17" y="2.5" width="14" height="11" rx="2.5" fill="currentColor" opacity=".75"/><rect x="17" y="34.5" width="14" height="11" rx="2.5" fill="currentColor" opacity=".75"/><circle cx="24" cy="24" r="13.5" fill="currentColor"/><circle cx="24" cy="24" r="10.2" fill="#fff"/><path d="M24 16.5V24l5 3" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/><rect x="37" y="22" width="3.2" height="4" rx="1" fill="currentColor"/></symbol>
+  <symbol id="p-cosmetic" viewBox="0 0 48 48"><rect x="8" y="25" width="13" height="19" rx="2.2" fill="currentColor"/><rect x="9.8" y="17" width="9.4" height="9" fill="currentColor" opacity=".7"/><path d="M10.5 17V9.5l8.5-4.5V17z" fill="currentColor"/><rect x="10.5" y="29" width="8" height="2" rx="1" fill="#fff" opacity=".55"/><circle cx="34" cy="32" r="11.5" fill="currentColor"/><circle cx="34" cy="32" r="8" fill="#fff" opacity=".88"/><circle cx="31.5" cy="29.5" r="2.4" fill="currentColor" opacity=".35"/></symbol>
+  <symbol id="p-robot" viewBox="0 0 48 48"><circle cx="24" cy="25" r="18" fill="currentColor"/><circle cx="24" cy="25" r="12.5" fill="none" stroke="#fff" stroke-width="1.4" opacity=".55"/><circle cx="24" cy="16.5" r="3.4" fill="#fff"/><rect x="16" y="28" width="16" height="3" rx="1.5" fill="#fff" opacity=".75"/><path d="M6 45h36" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".5"/></symbol>
+  <symbol id="p-crystal" viewBox="0 0 48 48"><path d="M12 18l5 6-2 19H9l-2-19z" fill="currentColor" opacity=".72"/><path d="M36 16l5 7-2 20h-6l-2-20z" fill="currentColor" opacity=".72"/><path d="M24 3l7 10-3 30h-8l-3-30z" fill="currentColor"/><path d="M24 3l-7 10h14z" fill="#fff" opacity=".45"/><path d="M24 13v30" stroke="#fff" stroke-width="1" opacity=".5"/><path d="M5 44.5h38" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="p-projector" viewBox="0 0 48 48"><path d="M31 22l15-8v24l-15-8z" fill="currentColor" opacity=".3"/><path d="M9 34v4.5M29 34v4.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><rect x="3" y="17" width="31" height="17" rx="3.2" fill="currentColor"/><circle cx="26" cy="25.5" r="5.8" fill="#fff"/><circle cx="26" cy="25.5" r="3" fill="currentColor"/><rect x="7.5" y="21.5" width="9" height="2.2" rx="1.1" fill="#fff" opacity=".6"/><rect x="7.5" y="26" width="6" height="2.2" rx="1.1" fill="#fff" opacity=".35"/></symbol>
+  <symbol id="p-fan" viewBox="0 0 48 48"><path d="M24 33v7" stroke="currentColor" stroke-width="3.2"/><rect x="14" y="40" width="20" height="4.5" rx="2.2" fill="currentColor"/><circle cx="24" cy="18" r="15.5" fill="none" stroke="currentColor" stroke-width="2.6"/><g fill="currentColor"><path d="M24 18c-3-6-1-12 3.6-12s3.4 7-3.6 12z"/><path d="M24 18c-3-6-1-12 3.6-12s3.4 7-3.6 12z" transform="rotate(120 24 18)"/><path d="M24 18c-3-6-1-12 3.6-12s3.4 7-3.6 12z" transform="rotate(240 24 18)"/></g><circle cx="24" cy="18" r="2.6" fill="#fff"/></symbol>
+  <symbol id="p-stock" viewBox="0 0 48 48"><rect x="6" y="30" width="7" height="13" rx="1" fill="currentColor" opacity=".55"/><rect x="17" y="24" width="7" height="19" rx="1" fill="currentColor" opacity=".72"/><rect x="28" y="17" width="7" height="26" rx="1" fill="currentColor" opacity=".9"/><path d="M5 24l11-8 8 5 16-14" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M32.5 6.5H41v8.5" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 45h40" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="p-massager" viewBox="0 0 48 48"><path d="M24 22v21" stroke="currentColor" stroke-width="3.6" stroke-linecap="round"/><path d="M14 14v8h20v-8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><rect x="7" y="5.5" width="14" height="9.5" rx="4.75" fill="currentColor"/><rect x="27" y="5.5" width="14" height="9.5" rx="4.75" fill="currentColor"/><ellipse cx="11.5" cy="8.6" rx="2.6" ry="1.1" fill="#fff" opacity=".6"/><ellipse cx="31.5" cy="8.6" rx="2.6" ry="1.1" fill="#fff" opacity=".6"/><rect x="22.6" y="30" width="2.8" height="6" rx="1.4" fill="#fff" opacity=".55"/></symbol>
+</svg>
+
+<!-- ============ BACKGROUND ============ -->
+<div class="bg-gradient" aria-hidden="true"></div>
+<div class="bg-light" aria-hidden="true"></div>
+<div class="bg-decor" id="bgDecor" aria-hidden="true"></div>
+<div class="bg-grid" aria-hidden="true"></div>
+<canvas class="fx-canvas" id="fxCanvas" aria-hidden="true"></canvas>
+
+<!-- ============ TOP BAR ============ -->
+<header class="topbar">
+  <div class="brand"><svg><use href="#i-heart"/></svg><span>Ploy <b class="js-age">22</b></span></div>
+  <div class="topbar-actions">
+    <button class="icon-btn" id="btnMusic" type="button" aria-pressed="true" title="เปิด/ปิดเพลง"><svg><use href="#i-music"/></svg><span class="sr-only">Music</span></button>
+    <button class="icon-btn" id="btnSfx" type="button" aria-pressed="true" title="เปิด/ปิดเสียงเอฟเฟกต์"><svg><use href="#i-volume"/></svg><span class="sr-only">Sound effects</span></button>
+  </div>
+</header>
+
+<main id="app">
+
+  <!-- ============ STEP 1 : GREETING ============ -->
+  <section class="page page-greet is-active" id="page-greet">
+    <div class="greet-gate" id="greetGate">
+      <p class="eyebrow">A message for you</p>
+      <button class="envelope" id="sealBtn" type="button" aria-label="เปิดจดหมาย">
+        <span class="env-back"></span>
+        <span class="env-letter"></span>
+        <span class="env-front"></span>
+        <span class="env-flap"></span>
+        <span class="env-seal"><svg><use href="#i-heart"/></svg></span>
+      </button>
+      <p class="gate-text">แตะเพื่อเปิด</p>
+      <p class="gate-hint">เปิดเสียงไว้ด้วยนะ</p>
+    </div>
+
+    <div class="greet-card" id="greetCard">
+      <div class="greet-hero">
+        <p class="eyebrow">Happy <span class="js-age">22</span>nd Birthday</p>
+        <h1 class="greet-title"><span class="script">Happy Birthday</span><span class="big-name" id="greetName">Ploy</span></h1>
+        <p class="date-chip"><svg><use href="#i-heart"/></svg> <span id="greetDate"></span> <svg><use href="#i-heart"/></svg></p>
+      </div>
+      <article class="letter">
+        <span class="letter-age js-age" aria-hidden="true">22</span>
+        <p class="letter-to" id="greetTo"></p>
+        <div class="letter-body" id="greetBody"></div>
+        <p class="letter-sign">With love,<br><span id="greetSign"></span></p>
+      </article>
+      <button class="btn btn-gold btn-lg" id="btnToMemories" type="button"><svg><use href="#i-photo"/></svg> ไปดูความทรงจำของเรา</button>
+    </div>
+  </section>
+
+  <!-- ============ STEP 2 : MEMORIES ============ -->
+  <section class="page page-memories" id="page-memories">
+    <div class="container">
+      <header class="page-head">
+        <button class="btn btn-ghost btn-sm back-pill" id="btnMemBack" type="button"><svg><use href="#i-back"/></svg> คำอวยพร</button>
+        <p class="eyebrow">Our Memories</p>
+        <h1 class="section-title">ความทรงจำของเรา</h1>
+        <p class="section-sub">ทุกรูป ทุกคลิป คือช่วงเวลาที่อยากเก็บไว้ตลอดไป · แตะเพื่อดูแบบเต็มจอ</p>
+        <span class="chip" id="memoryCount"></span>
+      </header>
+      <div class="memory-grid" id="memoryGrid"></div>
+
+      <div class="mem-cta">
+        <p class="cta-kicker">แต่ของขวัญปีนี้... ไม่ได้มาง่าย ๆ</p>
+        <p class="cta-text">ต้องผ่านเกมจิตวิทยาทั้ง 5 ด่านก่อน ถึงจะได้สุ่มของขวัญ</p>
+        <button class="btn btn-neon btn-lg" id="btnToGames" type="button"><svg><use href="#i-spade"/></svg> เข้าสู่ LAND OF 22</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STEP 3 : GAME HUB ============ -->
+  <section class="page page-hub" id="page-hub">
+    <div class="container">
+      <header class="page-head">
+        <button class="btn btn-ghost btn-sm back-pill" id="btnHubBack" type="button"><svg><use href="#i-back"/></svg> ความทรงจำ</button>
+        <p class="eyebrow neon">5 Games · 5 Cards · 2 Gifts</p>
+        <h1 class="hub-title">LAND OF <span>22</span></h1>
+        <p class="section-sub">ผ่านแต่ละเกมเพื่อรับไพ่ 1 ใบ · เกมถัดไปจะปลดล็อกเมื่อผ่านเกมก่อนหน้า · เล่นใหม่ได้ไม่จำกัด</p>
+      </header>
+
+      <div class="hub-progress">
+        <span>ไพ่ที่สะสม</span>
+        <div class="hub-track"><div class="hub-bar" id="hubBar"></div></div>
+        <b id="hubProgress">0 / 5</b>
+      </div>
+
+      <div class="hub-cards" id="hubCards"></div>
+
+      <div class="hub-gift">
+        <button class="btn btn-gold btn-lg" id="btnToGift" type="button" disabled><svg><use href="#i-gift"/></svg> สุ่มของขวัญ</button>
+        <p id="hubGiftNote"></p>
+      </div>
+
+      <footer class="hub-foot">
+        <button class="link-btn" id="btnReset" type="button">รีเซ็ตความคืบหน้า</button>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ============ GAME PLAY ============ -->
+  <section class="page page-game" id="page-game">
+    <div class="game-header">
+      <button class="icon-btn" id="btnGameBack" type="button" title="กลับหน้าเกม"><svg><use href="#i-back"/></svg><span class="sr-only">Back</span></button>
+      <div class="game-title-wrap">
+        <span class="game-kicker" id="gameKicker">GAME 01</span>
+        <h2 class="game-title" id="gameTitle">Game</h2>
+      </div>
+      <div class="hud" id="gameHud"></div>
+    </div>
+    <div class="game-stage" id="gameStage"></div>
+  </section>
+
+  <!-- ============ STEP 4 : GIFT DRAW ============ -->
+  <section class="page page-gift" id="page-gift">
+    <div class="container narrow center">
+      <p class="eyebrow">Gift Draw</p>
+      <h1 class="gift-title">สุ่มของขวัญ</h1>
+      <p class="section-sub">หมุนวงล้อ 2 ครั้ง · ได้ของขวัญ 2 ชิ้น</p>
+
+      <div class="wheel-wrap">
+        <div class="wheel-pointer" aria-hidden="true">
+          <svg viewBox="0 0 40 52"><defs><linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7E1AE"/><stop offset=".5" stop-color="#C99A4E"/><stop offset="1" stop-color="#F2D48F"/></linearGradient></defs><path d="M20 50 4 22A16 16 0 1 1 36 22z" fill="url(#gGold)"/><circle cx="20" cy="17" r="7" fill="#0B0910"/><path transform="translate(13.5 10.6) scale(.54)" fill="#FF5C8A" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        </div>
+        <canvas id="wheelCanvas" class="wheel-canvas" aria-label="วงล้อของขวัญ"></canvas>
+        <button class="wheel-hub" id="wheelHub" type="button" aria-label="Spin">SPIN</button>
+      </div>
+
+      <div class="wheel-actions">
+        <button class="btn btn-gold btn-lg" id="btnSpin" type="button"><svg><use href="#i-wheel"/></svg> <span>หมุนครั้งที่ 1</span></button>
+        <button class="btn btn-neon btn-lg" id="btnToFinal" type="button" hidden><svg><use href="#i-gift"/></svg> ไปรับเซอร์ไพรส์สุดท้าย</button>
+      </div>
+      <p class="wheel-note" id="wheelNote"></p>
+      <div class="prize-slots" id="prizeSlots"></div>
+    </div>
+  </section>
+
+  <!-- ============ FINAL ============ -->
+  <section class="page page-final" id="page-final">
+    <div class="container narrow center">
+      <svg class="final-crown" aria-hidden="true"><use href="#i-crown"/></svg>
+      <p class="eyebrow">All games cleared</p>
+      <h1 class="final-title"><span class="script">Happy <span class="js-age">22</span>nd Birthday</span><span class="big-name">Ploy</span></h1>
+      <div class="final-prizes" id="finalPrizes"></div>
+      <div class="final-wish" id="finalWish"></div>
+      <p class="final-sign">Made with Love, Just for You.</p>
+      <div class="final-actions">
+        <button class="btn btn-gold" id="btnCelebrate" type="button"><svg><use href="#i-sparkle"/></svg> ฉลองอีกครั้ง</button>
+        <button class="btn btn-ghost" id="btnFinalMem" type="button"><svg><use href="#i-photo"/></svg> ความทรงจำ</button>
+        <button class="btn btn-ghost" id="btnFinalHome" type="button"><svg><use href="#i-heart"/></svg> คำอวยพร</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ CINEMA INTRO (เข้าสู่โซนเกม) ============ -->
+<div class="cinema" id="cinema" hidden>
+  <div class="cin-noise"></div>
+  <div class="cin-vignette"></div>
+  <div class="cin-scan"></div>
+  <div class="cin-tape top"><span>DANGER · อันตราย · DO NOT ENTER · ห้ามเข้า · DANGER · อันตราย · DO NOT ENTER · ห้ามเข้า · DANGER · อันตราย · DO NOT ENTER · ห้ามเข้า ·&nbsp;</span></div>
+  <div class="cin-tape bottom"><span>GAME START · เกมเริ่มแล้ว · NO ESCAPE · ไม่มีทางหนี · GAME START · เกมเริ่มแล้ว · NO ESCAPE · ไม่มีทางหนี · GAME START · เกมเริ่มแล้ว ·&nbsp;</span></div>
+  <div class="cin-laser"></div>
+  <div class="cin-msg" id="cinMsg"></div>
+  <div class="cin-flash"></div>
+  <div class="cin-text">
+    <p class="cin-1">WELCOME TO</p>
+    <p class="cin-2 glitch" data-text="LAND OF 22">LAND OF <span>22</span></p>
+    <p class="cin-3">5 เกม · 5 ไพ่ · ของขวัญ 2 ชิ้น</p>
+    <div class="cin-suits"><svg><use href="#i-club"/></svg><svg class="r"><use href="#i-diamond"/></svg><svg><use href="#i-spade"/></svg><svg class="r"><use href="#i-heart"/></svg></div>
+    <p class="cin-4">ถ้ากล้า... แตะเพื่อเริ่มเกม</p>
+  </div>
+</div>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="ความทรงจำ" hidden>
+  <div class="lb-backdrop" data-lb-close></div>
+  <button class="icon-btn lb-close" type="button" data-lb-close title="ปิด"><svg><use href="#i-x"/></svg><span class="sr-only">Close</span></button>
+  <button class="icon-btn lb-prev" type="button" title="ก่อนหน้า"><svg><use href="#i-back"/></svg><span class="sr-only">Prev</span></button>
+  <div class="lb-body">
+    <div class="lb-media" id="lbMedia"></div>
+    <div class="lb-meta"><span id="lbCaption"></span><span class="lb-count" id="lbCount"></span></div>
+  </div>
+  <button class="icon-btn lb-next" type="button" title="ถัดไป"><svg><use href="#i-next"/></svg><span class="sr-only">Next</span></button>
+</div>
+
+<!-- ============ PRIZE MODAL ============ -->
+<div class="modal prize-modal" id="prizeModal" role="dialog" aria-modal="true" aria-labelledby="pmName" hidden>
+  <div class="modal-backdrop"></div>
+  <div class="modal-card pm-card">
+    <div class="pm-rays" aria-hidden="true"></div>
+    <p class="eyebrow" id="pmKicker">รางวัลที่ 1</p>
+    <div class="pm-icon" id="pmIcon"></div>
+    <h3 class="pm-name" id="pmName"></h3>
+    <p class="pm-desc" id="pmDesc"></p>
+    <button class="btn btn-gold" id="pmOk" type="button">ต่อไป</button>
+  </div>
+</div>
+
+<!-- ============ CONFIRM MODAL ============ -->
+<div class="modal" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmTitle" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card">
+    <h3 class="modal-title" id="confirmTitle">รีเซ็ตความคืบหน้า?</h3>
+    <p class="confirm-text">เกมที่ผ่านแล้วและผลการสุ่มของขวัญจะถูกล้างทั้งหมด</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>ยกเลิก</button>
+      <button class="btn btn-neon" type="button" id="confirmOk">รีเซ็ต</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ============ SCRIPTS (ลำดับสำคัญ) ============ -->
+<script src="js/config.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/memories.js"></script>
+<script src="js/games/stroop.js"></script>
+<script src="js/games/twothirds.js"></script>
+<script src="js/games/doors.js"></script>
+<script src="js/games/trust.js"></script>
+<script src="js/games/code.js"></script>
+<script src="js/wheel.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
